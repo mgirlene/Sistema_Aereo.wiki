@@ -1,6 +1,11 @@
+## Retornos Possíveis:
 
+* Json com as informações da solicitação (Status HTTP: 200).
+* Json vazio (Status HTTP: 200).
 
+##
 **URL da API:** <https://mncompany.herokuapp.com>
+##
 
 ##  API Situação Pagamento
 
@@ -11,13 +16,16 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_save.PNG)
+
 ### Editar
 * Função: Editar uma situação de pagamento
 * Caminho: /api/sitpag/update
 * Método: PUT
 * Requisição: HTTP
-* * Retorno: JSON
+* Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag__update.PNG)
 
 ### Excluir
 * Função: Excluir uma situação pagamento
@@ -26,6 +34,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_delete.PNG)
 
 ### Listar todas
 * Função: Listar todas as situações de pagamento
@@ -34,6 +43,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_findall.PNG)
 
 ### Listar por id
 * Função: Listar uma situação de pagamento por id
@@ -42,6 +52,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_findid.PNG)
 
 ## API Assento
 ### Cadastrar
@@ -51,6 +62,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 	
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_save.PNG)
 
 ### Editar
 * Função: Editar um assento 
@@ -59,6 +71,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 	
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_update.PNG)
 
 ### Excluir
 * Função: Excluir um assento
@@ -67,6 +80,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 	
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_delete.PNG)
 
 ### Listar todos
 * Função: Listar todos os assentos 
@@ -75,6 +89,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_findall.PNG)
 
 ### Listar por id
 * Função: Listar um assento pelo seu id
@@ -82,7 +97,8 @@
 * Método: GET
 * Requisição: HTTP
 * Retorno: JSON
-	
+
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_findid.PNG)
 
 ### Listar por id do voo
 * Função: Listar um assento pelo id do voo
@@ -91,6 +107,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_findvoo.PNG)
 
 ### Listar assentos disponíveis
 * Função: Listar todos os assentos que estão disponíveis
@@ -99,6 +116,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_disp.PNG)
 
 ### Listar assentos disponíveis por classe
 * Função: Listar todos os assentos disponíveis de determinada classe
@@ -107,7 +125,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 	
-
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/assento_disp_classe.PNG)
 
 ## API Voo
 ### Cadastrar
@@ -117,6 +135,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_save.PNG)
 
 ### Editar
 * Função: Editar um voo
@@ -125,6 +144,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 	
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_update.PNG)
 
 ### Excluir
 * Função: Excluir um voo
@@ -133,6 +153,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_delete.PNG)
 
 ### Listar todos
 * Função: Listar todos os voos 
@@ -141,6 +162,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_findall.PNG)
 
 ### Listar por id
 * Função: Listar um voo passando seu id
@@ -149,6 +171,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_findid.PNG)
 
 ### Listar por origem, destino e data
 * Função: Listar um voo passando a origem, destino e data de ida
@@ -157,7 +180,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
-
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/voo_findvoo.PNG)
 
 ## API Passagem
 
@@ -168,6 +191,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_save.PNG)
 
 ### Editar
 * Função: Editar uma passagem
@@ -176,6 +200,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_update.PNG)
 
 ### Excluir
 * Função: Excluir uma passagem
@@ -184,6 +209,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_delete.PNG)
 
 ### Listar todas
 * Função: Listar todas as passagens 
@@ -192,6 +218,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_findall.PNG)
 
 ### Listar por id
 * Função: Listar uma passagem passando seu id
@@ -200,6 +227,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_findid.PNG)
 
 ### Listar por usuário
 * Função: Listar todas as passagens de determinado usuário
@@ -208,13 +236,4 @@
 * Requisição: HTTP
 * Retorno: JSON
 
-
-
-## Retornos Possíveis:
-
-* Json com as informações da solicitação (Status HTTP: 200).
-* Json vazio (Status HTTP: 200).
-
-
-
-
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_finduser.PNG)
